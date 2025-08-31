@@ -78,7 +78,7 @@
 				<artifactId>frontend-maven-plugin</artifactId>
 				<version>1.15.1</version>
 				<configuration>
-					<workingDirectory>front-end/cc-fe</workingDirectory>
+					<workingDirectory>front-end</workingDirectory>
 					<installDirectory>target</installDirectory>
 				</configuration>
 				<executions>
@@ -120,7 +120,7 @@
 						<configuration>
 							<target>
 								<copy todir="${project.build.directory}/classes/public">
-									<fileset dir="${project.basedir}/front-end/cc-fe/build"/>
+									<fileset dir="${project.basedir}/front-end/build"/>
 								</copy>
 							</target>
 						</configuration>
